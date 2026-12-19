@@ -1,0 +1,17 @@
+{
+ "cohort": "synthetic nacc",
+ "samples": 150,
+ "subjects": 120,
+ "diagnosis": {
+  "CN": 50,
+  "MCI": 50,
+  "AD": 50
+ },
+ "tracer": {
+  "SYN": 150
+ },
+ "n_clinical": 83,
+ "n_mri": 849,
+ "n_pet_suvr": 161,
+ "n_tracer_onehot": 0
+}

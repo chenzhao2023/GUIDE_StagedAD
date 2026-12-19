@@ -1,0 +1,7 @@
+# Only for the thesis-era processing helpers in data_processing/utils/ (radiomics, graph features).
+# Install into the training environment if those helpers are used. Versions as on the original server.
+SimpleITK==2.5.4
+pyradiomics==3.0.1
+opencv-python-headless==4.9.0.80
+networkx==3.2.1
+dicom2nifti==2.5.1

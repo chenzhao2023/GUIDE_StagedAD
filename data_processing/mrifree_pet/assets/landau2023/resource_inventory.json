@@ -1,0 +1,36 @@
+{
+  "objective": "Faithful Landau 2023 AV45/FBP MRI-free CL reproduction",
+  "paper_doi": "10.1002/alz.12668",
+  "reproduction_ready": false,
+  "original_fbp_pet_template": {
+    "acquired": false,
+    "path": null,
+    "authors_filename": null,
+    "verified_download_url": null,
+    "description": "Original tracer-specific FBP PET average from 200 ADNI participants, Methods 2.4.1 / Figure 1",
+    "distribution_statement": "Main paper states PET templates will be made available through ADNI; current binary location unverified"
+  },
+  "supporting_information": {
+    "acquired": false,
+    "publisher_filename": "alz12668-sup-0001-SuppMat.docx",
+    "publisher_url": "https://alz-journals.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Falz.12668&file=alz12668-sup-0001-SuppMat.docx",
+    "latest_attempt": "Publisher download returned HTTP 403; no local file acquired"
+  },
+  "original_registration_batch_or_settings": {
+    "acquired": false,
+    "path": null,
+    "note": "Do not infer the exact PET normalization module/parameters from the MRI-template-construction description alone"
+  },
+  "gaain_cl_masks": {
+    "public_standard_masks_available_locally": true,
+    "target_path": "../gaain/voi_ctx_2mm.nii",
+    "reference_path": "../gaain/voi_WhlCbl_2mm.nii",
+    "note": "Check exact grid, sampling and version against the authors' original workflow"
+  },
+  "existing_prototype": {
+    "config": "../../configs/av45_cl_prototype.json",
+    "template": "../rpop/Template_FBP_all.nii",
+    "backend": "ANTsPy",
+    "is_landau_reproduction": false
+  }
+}

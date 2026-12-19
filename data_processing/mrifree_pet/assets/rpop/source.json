@@ -1,0 +1,29 @@
+{
+  "repository": "https://github.com/LeoIacca/rPOP",
+  "commit": "0f6af1c4e6d2ccf525d9c1b1250996673411d42e",
+  "template_url": "https://raw.githubusercontent.com/LeoIacca/rPOP/0f6af1c4e6d2ccf525d9c1b1250996673411d42e/templates/Template_FBP_all.nii",
+  "templates": {
+    "FBP": {
+      "url": "https://raw.githubusercontent.com/LeoIacca/rPOP/0f6af1c4e6d2ccf525d9c1b1250996673411d42e/templates/Template_FBP_all.nii",
+      "sha256": "4fc3aeb21aab3dcc83bcdc98cd925abc954d93b594d12a43db2518dd8043fca3"
+    },
+    "FBB": {
+      "url": "https://raw.githubusercontent.com/LeoIacca/rPOP/0f6af1c4e6d2ccf525d9c1b1250996673411d42e/templates/Template_FBB_all.nii",
+      "sha256": "1c11f541ed909c64a1bc2350832e8ec8fad8edc40877c5d18a2e7ea7e1c29d34"
+    },
+    "PIB": {
+      "repository": "https://github.com/tkkarjal/magia",
+      "commit": "8e94d0cd6b272f027deb57bd21c01d76a50eaf83",
+      "url": "https://raw.githubusercontent.com/tkkarjal/magia/8e94d0cd6b272f027deb57bd21c01d76a50eaf83/templates/%5B11c%5Dpib.nii",
+      "sha256": "98ea3f9420a97327988602fb4e3a20b6365da6ca4f392d565157734ca523890e",
+      "source_record": "PIB_source.json",
+      "source_not_rpop": true
+    }
+  },
+  "PIB": {
+    "available_in_pinned_rpop": false,
+    "installed_from_external_author_source": true,
+    "path": "Template_PIB_all.nii",
+    "source_record": "PIB_source.json"
+  }
+}

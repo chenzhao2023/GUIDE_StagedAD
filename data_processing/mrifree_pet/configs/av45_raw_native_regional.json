@@ -1,0 +1,42 @@
+{
+  "method_id": "av45_raw_native_rigid_average_antspy_rpop_research_v0.4",
+  "template": "../assets/rpop/Template_FBP_all.nii",
+  "template_source": "rPOP FBP average template, pinned original source in assets/rpop/source.json; not Landau 2023 original template",
+  "target_mask": "../assets/gaain/voi_ctx_2mm.nii",
+  "reference_mask": "../assets/gaain/voi_WhlCbl_2mm.nii",
+  "mask_affine_policy": "sform",
+  "mask_source": "GAAIN standard 2 mm Centiloid CTX and whole cerebellum",
+  "tracer": "FBP",
+  "registration": {
+    "backend": "antspy",
+    "transform": "SyN",
+    "seed": 2026,
+    "aff_iterations": [
+      1000,
+      500,
+      250,
+      100
+    ],
+    "reg_iterations": [
+      60,
+      40,
+      20
+    ]
+  },
+  "min_coverage": 0.995,
+  "max_mask_volume_change": 0.01,
+  "allow_unverified_timing": true,
+  "calibration": null,
+  "interpretation": "Raw AV45 frame rigid alignment and duration-weighted averaging, no resolution harmonization. Native FWHM unknown. DICOM-reported timing unvalidated. Research SUVR only; no calibrated CL or amyloid status.",
+  "regional": {
+    "atlas_id": "cvs35_DK_MNI152_research",
+    "atlas": "../assets/cvs35_dk/atlas_cvs35_dk_mni_mm.nii.gz",
+    "definitions": "../assets/cvs35_dk/regions.json",
+    "source_record": "../assets/cvs35_dk/source.json",
+    "space_compatibility": "MNI152 CVS35 atlas sampled on rPOP FBP MNI grid; experimental, visual QC required",
+    "min_coverage": 0.995,
+    "small_roi_voxels": 20,
+    "max_total_atlas_volume_change": 0.05
+  },
+  "allow_native_resolution": true
+}

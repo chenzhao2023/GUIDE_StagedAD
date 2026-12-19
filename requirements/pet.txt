@@ -1,0 +1,12 @@
+# MRI-free PET pipeline environment (data_processing/mrifree_pet and the NACC/OASIS adapters).
+# It needs numpy 2.x and ANTsPy, which conflict with the training environment, so it is a separate venv.
+# Versions are those of the environment the PET features were produced with (Python 3.11).
+antspyx==0.6.3
+numpy==2.3.5
+scipy==1.15.3
+nibabel==5.5.0
+matplotlib==3.11.2
+pydicom==3.0.2
+pandas==3.1.1
+requests==2.34.2
+pytest==9.2.0

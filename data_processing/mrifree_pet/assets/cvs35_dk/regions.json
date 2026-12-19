@@ -1,0 +1,1234 @@
+{
+  "schema_version": 1,
+  "atlas_id": "cvs35_DK_MNI152_research",
+  "regions": [
+    {
+      "name": "SUMMARY",
+      "source_reference_column": "SUMMARY_SUVR",
+      "labels": [
+        1003,
+        1012,
+        1014,
+        1018,
+        1019,
+        1020,
+        1027,
+        1028,
+        1032,
+        1002,
+        1026,
+        1010,
+        1023,
+        1008,
+        1029,
+        1025,
+        1031,
+        1015,
+        1009,
+        1030,
+        2003,
+        2012,
+        2014,
+        2018,
+        2019,
+        2020,
+        2027,
+        2028,
+        2032,
+        2002,
+        2026,
+        2010,
+        2023,
+        2008,
+        2029,
+        2025,
+        2031,
+        2015,
+        2009,
+        2030
+      ]
+    },
+    {
+      "name": "WHOLECEREBELLUM",
+      "source_reference_column": "WHOLECEREBELLUM_SUVR",
+      "mask": "reference"
+    },
+    {
+      "name": "COMPOSITE_REF",
+      "source_reference_column": "COMPOSITE_REF_SUVR",
+      "unavailable_reason": "validated_reference_mask_required"
+    },
+    {
+      "name": "CEREBELLUM_CORTEX",
+      "source_reference_column": "CEREBELLUM_CORTEX_SUVR",
+      "labels": [
+        8,
+        47
+      ]
+    },
+    {
+      "name": "ERODED_SUBCORTICALWM",
+      "source_reference_column": "ERODED_SUBCORTICALWM_SUVR",
+      "unavailable_reason": "validated_reference_mask_required"
+    },
+    {
+      "name": "BRAINSTEM",
+      "source_reference_column": "BRAINSTEM_SUVR",
+      "labels": [
+        16
+      ]
+    },
+    {
+      "name": "CC_ANTERIOR",
+      "source_reference_column": "CC_ANTERIOR_SUVR",
+      "labels": [
+        255
+      ]
+    },
+    {
+      "name": "CC_CENTRAL",
+      "source_reference_column": "CC_CENTRAL_SUVR",
+      "labels": [
+        253
+      ]
+    },
+    {
+      "name": "CC_MID_ANTERIOR",
+      "source_reference_column": "CC_MID_ANTERIOR_SUVR",
+      "labels": [
+        254
+      ]
+    },
+    {
+      "name": "CC_MID_POSTERIOR",
+      "source_reference_column": "CC_MID_POSTERIOR_SUVR",
+      "labels": [
+        252
+      ]
+    },
+    {
+      "name": "CC_POSTERIOR",
+      "source_reference_column": "CC_POSTERIOR_SUVR",
+      "labels": [
+        251
+      ]
+    },
+    {
+      "name": "CSF",
+      "source_reference_column": "CSF_SUVR",
+      "labels": [
+        24
+      ]
+    },
+    {
+      "name": "VENTRICLE_3RD",
+      "source_reference_column": "VENTRICLE_3RD_SUVR",
+      "labels": [
+        14
+      ]
+    },
+    {
+      "name": "VENTRICLE_4TH",
+      "source_reference_column": "VENTRICLE_4TH_SUVR",
+      "labels": [
+        15
+      ]
+    },
+    {
+      "name": "VENTRICLE_5TH",
+      "source_reference_column": "VENTRICLE_5TH_SUVR",
+      "unavailable_reason": "label_absent_from_cvs35_atlas"
+    },
+    {
+      "name": "WM_HYPOINTENSITIES",
+      "source_reference_column": "WM_HYPOINTENSITIES_SUVR",
+      "labels": [
+        77
+      ]
+    },
+    {
+      "name": "NON_WM_HYPOINTENSITIES",
+      "source_reference_column": "NON_WM_HYPOINTENSITIES_SUVR",
+      "labels": [
+        80
+      ]
+    },
+    {
+      "name": "CTX_BANKSSTS",
+      "source_reference_column": "CTX_BANKSSTS_SUVR",
+      "labels": [
+        1001,
+        2001
+      ]
+    },
+    {
+      "name": "CTX_CAUDALANTERIORCINGULATE",
+      "source_reference_column": "CTX_CAUDALANTERIORCINGULATE_SUVR",
+      "labels": [
+        1002,
+        2002
+      ]
+    },
+    {
+      "name": "CTX_CAUDALMIDDLEFRONTAL",
+      "source_reference_column": "CTX_CAUDALMIDDLEFRONTAL_SUVR",
+      "labels": [
+        1003,
+        2003
+      ]
+    },
+    {
+      "name": "CTX_CUNEUS",
+      "source_reference_column": "CTX_CUNEUS_SUVR",
+      "labels": [
+        1005,
+        2005
+      ]
+    },
+    {
+      "name": "CTX_ENTORHINAL",
+      "source_reference_column": "CTX_ENTORHINAL_SUVR",
+      "labels": [
+        1006,
+        2006
+      ]
+    },
+    {
+      "name": "CTX_FRONTALPOLE",
+      "source_reference_column": "CTX_FRONTALPOLE_SUVR",
+      "labels": [
+        1032,
+        2032
+      ]
+    },
+    {
+      "name": "CTX_FUSIFORM",
+      "source_reference_column": "CTX_FUSIFORM_SUVR",
+      "labels": [
+        1007,
+        2007
+      ]
+    },
+    {
+      "name": "CTX_INFERIORPARIETAL",
+      "source_reference_column": "CTX_INFERIORPARIETAL_SUVR",
+      "labels": [
+        1008,
+        2008
+      ]
+    },
+    {
+      "name": "CTX_INFERIORTEMPORAL",
+      "source_reference_column": "CTX_INFERIORTEMPORAL_SUVR",
+      "labels": [
+        1009,
+        2009
+      ]
+    },
+    {
+      "name": "CTX_INSULA",
+      "source_reference_column": "CTX_INSULA_SUVR",
+      "labels": [
+        1035,
+        2035
+      ]
+    },
+    {
+      "name": "CTX_ISTHMUSCINGULATE",
+      "source_reference_column": "CTX_ISTHMUSCINGULATE_SUVR",
+      "labels": [
+        1010,
+        2010
+      ]
+    },
+    {
+      "name": "CTX_LATERALOCCIPITAL",
+      "source_reference_column": "CTX_LATERALOCCIPITAL_SUVR",
+      "labels": [
+        1011,
+        2011
+      ]
+    },
+    {
+      "name": "CTX_LATERALORBITOFRONTAL",
+      "source_reference_column": "CTX_LATERALORBITOFRONTAL_SUVR",
+      "labels": [
+        1012,
+        2012
+      ]
+    },
+    {
+      "name": "CTX_LINGUAL",
+      "source_reference_column": "CTX_LINGUAL_SUVR",
+      "labels": [
+        1013,
+        2013
+      ]
+    },
+    {
+      "name": "CTX_MEDIALORBITOFRONTAL",
+      "source_reference_column": "CTX_MEDIALORBITOFRONTAL_SUVR",
+      "labels": [
+        1014,
+        2014
+      ]
+    },
+    {
+      "name": "CTX_MIDDLETEMPORAL",
+      "source_reference_column": "CTX_MIDDLETEMPORAL_SUVR",
+      "labels": [
+        1015,
+        2015
+      ]
+    },
+    {
+      "name": "CTX_PARACENTRAL",
+      "source_reference_column": "CTX_PARACENTRAL_SUVR",
+      "labels": [
+        1017,
+        2017
+      ]
+    },
+    {
+      "name": "CTX_PARAHIPPOCAMPAL",
+      "source_reference_column": "CTX_PARAHIPPOCAMPAL_SUVR",
+      "labels": [
+        1016,
+        2016
+      ]
+    },
+    {
+      "name": "CTX_PARSOPERCULARIS",
+      "source_reference_column": "CTX_PARSOPERCULARIS_SUVR",
+      "labels": [
+        1018,
+        2018
+      ]
+    },
+    {
+      "name": "CTX_PARSORBITALIS",
+      "source_reference_column": "CTX_PARSORBITALIS_SUVR",
+      "labels": [
+        1019,
+        2019
+      ]
+    },
+    {
+      "name": "CTX_PARSTRIANGULARIS",
+      "source_reference_column": "CTX_PARSTRIANGULARIS_SUVR",
+      "labels": [
+        1020,
+        2020
+      ]
+    },
+    {
+      "name": "CTX_PERICALCARINE",
+      "source_reference_column": "CTX_PERICALCARINE_SUVR",
+      "labels": [
+        1021,
+        2021
+      ]
+    },
+    {
+      "name": "CTX_POSTCENTRAL",
+      "source_reference_column": "CTX_POSTCENTRAL_SUVR",
+      "labels": [
+        1022,
+        2022
+      ]
+    },
+    {
+      "name": "CTX_POSTERIORCINGULATE",
+      "source_reference_column": "CTX_POSTERIORCINGULATE_SUVR",
+      "labels": [
+        1023,
+        2023
+      ]
+    },
+    {
+      "name": "CTX_PRECENTRAL",
+      "source_reference_column": "CTX_PRECENTRAL_SUVR",
+      "labels": [
+        1024,
+        2024
+      ]
+    },
+    {
+      "name": "CTX_PRECUNEUS",
+      "source_reference_column": "CTX_PRECUNEUS_SUVR",
+      "labels": [
+        1025,
+        2025
+      ]
+    },
+    {
+      "name": "CTX_ROSTRALANTERIORCINGULATE",
+      "source_reference_column": "CTX_ROSTRALANTERIORCINGULATE_SUVR",
+      "labels": [
+        1026,
+        2026
+      ]
+    },
+    {
+      "name": "CTX_ROSTRALMIDDLEFRONTAL",
+      "source_reference_column": "CTX_ROSTRALMIDDLEFRONTAL_SUVR",
+      "labels": [
+        1027,
+        2027
+      ]
+    },
+    {
+      "name": "CTX_SUPERIORFRONTAL",
+      "source_reference_column": "CTX_SUPERIORFRONTAL_SUVR",
+      "labels": [
+        1028,
+        2028
+      ]
+    },
+    {
+      "name": "CTX_SUPERIORPARIETAL",
+      "source_reference_column": "CTX_SUPERIORPARIETAL_SUVR",
+      "labels": [
+        1029,
+        2029
+      ]
+    },
+    {
+      "name": "CTX_SUPERIORTEMPORAL",
+      "source_reference_column": "CTX_SUPERIORTEMPORAL_SUVR",
+      "labels": [
+        1030,
+        2030
+      ]
+    },
+    {
+      "name": "CTX_SUPRAMARGINAL",
+      "source_reference_column": "CTX_SUPRAMARGINAL_SUVR",
+      "labels": [
+        1031,
+        2031
+      ]
+    },
+    {
+      "name": "CTX_TEMPORALPOLE",
+      "source_reference_column": "CTX_TEMPORALPOLE_SUVR",
+      "labels": [
+        1033,
+        2033
+      ]
+    },
+    {
+      "name": "CTX_TRANSVERSETEMPORAL",
+      "source_reference_column": "CTX_TRANSVERSETEMPORAL_SUVR",
+      "labels": [
+        1034,
+        2034
+      ]
+    },
+    {
+      "name": "ACCUMBENS_AREA",
+      "source_reference_column": "ACCUMBENS_AREA_SUVR",
+      "labels": [
+        26,
+        58
+      ]
+    },
+    {
+      "name": "AMYGDALA",
+      "source_reference_column": "AMYGDALA_SUVR",
+      "labels": [
+        18,
+        54
+      ]
+    },
+    {
+      "name": "CAUDATE",
+      "source_reference_column": "CAUDATE_SUVR",
+      "labels": [
+        11,
+        50
+      ]
+    },
+    {
+      "name": "CEREBELLUM_WHITE_MATTER",
+      "source_reference_column": "CEREBELLUM_WHITE_MATTER_SUVR",
+      "labels": [
+        7,
+        46
+      ]
+    },
+    {
+      "name": "CEREBRAL_WHITE_MATTER",
+      "source_reference_column": "CEREBRAL_WHITE_MATTER_SUVR",
+      "labels": [
+        2,
+        41
+      ]
+    },
+    {
+      "name": "CHOROID_PLEXUS",
+      "source_reference_column": "CHOROID_PLEXUS_SUVR",
+      "labels": [
+        31,
+        63
+      ]
+    },
+    {
+      "name": "HIPPOCAMPUS",
+      "source_reference_column": "HIPPOCAMPUS_SUVR",
+      "labels": [
+        17,
+        53
+      ]
+    },
+    {
+      "name": "OPTIC_CHIASM",
+      "source_reference_column": "OPTIC_CHIASM_SUVR",
+      "labels": [
+        85
+      ]
+    },
+    {
+      "name": "INF_LAT_VENT",
+      "source_reference_column": "INF_LAT_VENT_SUVR",
+      "labels": [
+        5,
+        44
+      ]
+    },
+    {
+      "name": "LATERAL_VENTRICLE",
+      "source_reference_column": "LATERAL_VENTRICLE_SUVR",
+      "labels": [
+        4,
+        43
+      ]
+    },
+    {
+      "name": "PALLIDUM",
+      "source_reference_column": "PALLIDUM_SUVR",
+      "labels": [
+        13,
+        52
+      ]
+    },
+    {
+      "name": "PUTAMEN",
+      "source_reference_column": "PUTAMEN_SUVR",
+      "labels": [
+        12,
+        51
+      ]
+    },
+    {
+      "name": "THALAMUS_PROPER",
+      "source_reference_column": "THALAMUS_PROPER_SUVR",
+      "labels": [
+        10,
+        49
+      ]
+    },
+    {
+      "name": "VENTRALDC",
+      "source_reference_column": "VENTRALDC_SUVR",
+      "labels": [
+        28,
+        60
+      ]
+    },
+    {
+      "name": "VESSEL",
+      "source_reference_column": "VESSEL_SUVR",
+      "labels": [
+        30,
+        62
+      ]
+    },
+    {
+      "name": "CTX_LH_BANKSSTS",
+      "source_reference_column": "CTX_LH_BANKSSTS_SUVR",
+      "labels": [
+        1001
+      ]
+    },
+    {
+      "name": "CTX_LH_CAUDALANTERIORCINGULATE",
+      "source_reference_column": "CTX_LH_CAUDALANTERIORCINGULATE_SUVR",
+      "labels": [
+        1002
+      ]
+    },
+    {
+      "name": "CTX_LH_CAUDALMIDDLEFRONTAL",
+      "source_reference_column": "CTX_LH_CAUDALMIDDLEFRONTAL_SUVR",
+      "labels": [
+        1003
+      ]
+    },
+    {
+      "name": "CTX_LH_CUNEUS",
+      "source_reference_column": "CTX_LH_CUNEUS_SUVR",
+      "labels": [
+        1005
+      ]
+    },
+    {
+      "name": "CTX_LH_ENTORHINAL",
+      "source_reference_column": "CTX_LH_ENTORHINAL_SUVR",
+      "labels": [
+        1006
+      ]
+    },
+    {
+      "name": "CTX_LH_FRONTALPOLE",
+      "source_reference_column": "CTX_LH_FRONTALPOLE_SUVR",
+      "labels": [
+        1032
+      ]
+    },
+    {
+      "name": "CTX_LH_FUSIFORM",
+      "source_reference_column": "CTX_LH_FUSIFORM_SUVR",
+      "labels": [
+        1007
+      ]
+    },
+    {
+      "name": "CTX_LH_INFERIORPARIETAL",
+      "source_reference_column": "CTX_LH_INFERIORPARIETAL_SUVR",
+      "labels": [
+        1008
+      ]
+    },
+    {
+      "name": "CTX_LH_INFERIORTEMPORAL",
+      "source_reference_column": "CTX_LH_INFERIORTEMPORAL_SUVR",
+      "labels": [
+        1009
+      ]
+    },
+    {
+      "name": "CTX_LH_INSULA",
+      "source_reference_column": "CTX_LH_INSULA_SUVR",
+      "labels": [
+        1035
+      ]
+    },
+    {
+      "name": "CTX_LH_ISTHMUSCINGULATE",
+      "source_reference_column": "CTX_LH_ISTHMUSCINGULATE_SUVR",
+      "labels": [
+        1010
+      ]
+    },
+    {
+      "name": "CTX_LH_LATERALOCCIPITAL",
+      "source_reference_column": "CTX_LH_LATERALOCCIPITAL_SUVR",
+      "labels": [
+        1011
+      ]
+    },
+    {
+      "name": "CTX_LH_LATERALORBITOFRONTAL",
+      "source_reference_column": "CTX_LH_LATERALORBITOFRONTAL_SUVR",
+      "labels": [
+        1012
+      ]
+    },
+    {
+      "name": "CTX_LH_LINGUAL",
+      "source_reference_column": "CTX_LH_LINGUAL_SUVR",
+      "labels": [
+        1013
+      ]
+    },
+    {
+      "name": "CTX_LH_MEDIALORBITOFRONTAL",
+      "source_reference_column": "CTX_LH_MEDIALORBITOFRONTAL_SUVR",
+      "labels": [
+        1014
+      ]
+    },
+    {
+      "name": "CTX_LH_MIDDLETEMPORAL",
+      "source_reference_column": "CTX_LH_MIDDLETEMPORAL_SUVR",
+      "labels": [
+        1015
+      ]
+    },
+    {
+      "name": "CTX_LH_PARACENTRAL",
+      "source_reference_column": "CTX_LH_PARACENTRAL_SUVR",
+      "labels": [
+        1017
+      ]
+    },
+    {
+      "name": "CTX_LH_PARAHIPPOCAMPAL",
+      "source_reference_column": "CTX_LH_PARAHIPPOCAMPAL_SUVR",
+      "labels": [
+        1016
+      ]
+    },
+    {
+      "name": "CTX_LH_PARSOPERCULARIS",
+      "source_reference_column": "CTX_LH_PARSOPERCULARIS_SUVR",
+      "labels": [
+        1018
+      ]
+    },
+    {
+      "name": "CTX_LH_PARSORBITALIS",
+      "source_reference_column": "CTX_LH_PARSORBITALIS_SUVR",
+      "labels": [
+        1019
+      ]
+    },
+    {
+      "name": "CTX_LH_PARSTRIANGULARIS",
+      "source_reference_column": "CTX_LH_PARSTRIANGULARIS_SUVR",
+      "labels": [
+        1020
+      ]
+    },
+    {
+      "name": "CTX_LH_PERICALCARINE",
+      "source_reference_column": "CTX_LH_PERICALCARINE_SUVR",
+      "labels": [
+        1021
+      ]
+    },
+    {
+      "name": "CTX_LH_POSTCENTRAL",
+      "source_reference_column": "CTX_LH_POSTCENTRAL_SUVR",
+      "labels": [
+        1022
+      ]
+    },
+    {
+      "name": "CTX_LH_POSTERIORCINGULATE",
+      "source_reference_column": "CTX_LH_POSTERIORCINGULATE_SUVR",
+      "labels": [
+        1023
+      ]
+    },
+    {
+      "name": "CTX_LH_PRECENTRAL",
+      "source_reference_column": "CTX_LH_PRECENTRAL_SUVR",
+      "labels": [
+        1024
+      ]
+    },
+    {
+      "name": "CTX_LH_PRECUNEUS",
+      "source_reference_column": "CTX_LH_PRECUNEUS_SUVR",
+      "labels": [
+        1025
+      ]
+    },
+    {
+      "name": "CTX_LH_ROSTRALANTERIORCINGULATE",
+      "source_reference_column": "CTX_LH_ROSTRALANTERIORCINGULATE_SUVR",
+      "labels": [
+        1026
+      ]
+    },
+    {
+      "name": "CTX_LH_ROSTRALMIDDLEFRONTAL",
+      "source_reference_column": "CTX_LH_ROSTRALMIDDLEFRONTAL_SUVR",
+      "labels": [
+        1027
+      ]
+    },
+    {
+      "name": "CTX_LH_SUPERIORFRONTAL",
+      "source_reference_column": "CTX_LH_SUPERIORFRONTAL_SUVR",
+      "labels": [
+        1028
+      ]
+    },
+    {
+      "name": "CTX_LH_SUPERIORPARIETAL",
+      "source_reference_column": "CTX_LH_SUPERIORPARIETAL_SUVR",
+      "labels": [
+        1029
+      ]
+    },
+    {
+      "name": "CTX_LH_SUPERIORTEMPORAL",
+      "source_reference_column": "CTX_LH_SUPERIORTEMPORAL_SUVR",
+      "labels": [
+        1030
+      ]
+    },
+    {
+      "name": "CTX_LH_SUPRAMARGINAL",
+      "source_reference_column": "CTX_LH_SUPRAMARGINAL_SUVR",
+      "labels": [
+        1031
+      ]
+    },
+    {
+      "name": "CTX_LH_TEMPORALPOLE",
+      "source_reference_column": "CTX_LH_TEMPORALPOLE_SUVR",
+      "labels": [
+        1033
+      ]
+    },
+    {
+      "name": "CTX_LH_TRANSVERSETEMPORAL",
+      "source_reference_column": "CTX_LH_TRANSVERSETEMPORAL_SUVR",
+      "labels": [
+        1034
+      ]
+    },
+    {
+      "name": "CTX_RH_BANKSSTS",
+      "source_reference_column": "CTX_RH_BANKSSTS_SUVR",
+      "labels": [
+        2001
+      ]
+    },
+    {
+      "name": "CTX_RH_CAUDALANTERIORCINGULATE",
+      "source_reference_column": "CTX_RH_CAUDALANTERIORCINGULATE_SUVR",
+      "labels": [
+        2002
+      ]
+    },
+    {
+      "name": "CTX_RH_CAUDALMIDDLEFRONTAL",
+      "source_reference_column": "CTX_RH_CAUDALMIDDLEFRONTAL_SUVR",
+      "labels": [
+        2003
+      ]
+    },
+    {
+      "name": "CTX_RH_CUNEUS",
+      "source_reference_column": "CTX_RH_CUNEUS_SUVR",
+      "labels": [
+        2005
+      ]
+    },
+    {
+      "name": "CTX_RH_ENTORHINAL",
+      "source_reference_column": "CTX_RH_ENTORHINAL_SUVR",
+      "labels": [
+        2006
+      ]
+    },
+    {
+      "name": "CTX_RH_FRONTALPOLE",
+      "source_reference_column": "CTX_RH_FRONTALPOLE_SUVR",
+      "labels": [
+        2032
+      ]
+    },
+    {
+      "name": "CTX_RH_FUSIFORM",
+      "source_reference_column": "CTX_RH_FUSIFORM_SUVR",
+      "labels": [
+        2007
+      ]
+    },
+    {
+      "name": "CTX_RH_INFERIORPARIETAL",
+      "source_reference_column": "CTX_RH_INFERIORPARIETAL_SUVR",
+      "labels": [
+        2008
+      ]
+    },
+    {
+      "name": "CTX_RH_INFERIORTEMPORAL",
+      "source_reference_column": "CTX_RH_INFERIORTEMPORAL_SUVR",
+      "labels": [
+        2009
+      ]
+    },
+    {
+      "name": "CTX_RH_INSULA",
+      "source_reference_column": "CTX_RH_INSULA_SUVR",
+      "labels": [
+        2035
+      ]
+    },
+    {
+      "name": "CTX_RH_ISTHMUSCINGULATE",
+      "source_reference_column": "CTX_RH_ISTHMUSCINGULATE_SUVR",
+      "labels": [
+        2010
+      ]
+    },
+    {
+      "name": "CTX_RH_LATERALOCCIPITAL",
+      "source_reference_column": "CTX_RH_LATERALOCCIPITAL_SUVR",
+      "labels": [
+        2011
+      ]
+    },
+    {
+      "name": "CTX_RH_LATERALORBITOFRONTAL",
+      "source_reference_column": "CTX_RH_LATERALORBITOFRONTAL_SUVR",
+      "labels": [
+        2012
+      ]
+    },
+    {
+      "name": "CTX_RH_LINGUAL",
+      "source_reference_column": "CTX_RH_LINGUAL_SUVR",
+      "labels": [
+        2013
+      ]
+    },
+    {
+      "name": "CTX_RH_MEDIALORBITOFRONTAL",
+      "source_reference_column": "CTX_RH_MEDIALORBITOFRONTAL_SUVR",
+      "labels": [
+        2014
+      ]
+    },
+    {
+      "name": "CTX_RH_MIDDLETEMPORAL",
+      "source_reference_column": "CTX_RH_MIDDLETEMPORAL_SUVR",
+      "labels": [
+        2015
+      ]
+    },
+    {
+      "name": "CTX_RH_PARACENTRAL",
+      "source_reference_column": "CTX_RH_PARACENTRAL_SUVR",
+      "labels": [
+        2017
+      ]
+    },
+    {
+      "name": "CTX_RH_PARAHIPPOCAMPAL",
+      "source_reference_column": "CTX_RH_PARAHIPPOCAMPAL_SUVR",
+      "labels": [
+        2016
+      ]
+    },
+    {
+      "name": "CTX_RH_PARSOPERCULARIS",
+      "source_reference_column": "CTX_RH_PARSOPERCULARIS_SUVR",
+      "labels": [
+        2018
+      ]
+    },
+    {
+      "name": "CTX_RH_PARSORBITALIS",
+      "source_reference_column": "CTX_RH_PARSORBITALIS_SUVR",
+      "labels": [
+        2019
+      ]
+    },
+    {
+      "name": "CTX_RH_PARSTRIANGULARIS",
+      "source_reference_column": "CTX_RH_PARSTRIANGULARIS_SUVR",
+      "labels": [
+        2020
+      ]
+    },
+    {
+      "name": "CTX_RH_PERICALCARINE",
+      "source_reference_column": "CTX_RH_PERICALCARINE_SUVR",
+      "labels": [
+        2021
+      ]
+    },
+    {
+      "name": "CTX_RH_POSTCENTRAL",
+      "source_reference_column": "CTX_RH_POSTCENTRAL_SUVR",
+      "labels": [
+        2022
+      ]
+    },
+    {
+      "name": "CTX_RH_POSTERIORCINGULATE",
+      "source_reference_column": "CTX_RH_POSTERIORCINGULATE_SUVR",
+      "labels": [
+        2023
+      ]
+    },
+    {
+      "name": "CTX_RH_PRECENTRAL",
+      "source_reference_column": "CTX_RH_PRECENTRAL_SUVR",
+      "labels": [
+        2024
+      ]
+    },
+    {
+      "name": "CTX_RH_PRECUNEUS",
+      "source_reference_column": "CTX_RH_PRECUNEUS_SUVR",
+      "labels": [
+        2025
+      ]
+    },
+    {
+      "name": "CTX_RH_ROSTRALANTERIORCINGULATE",
+      "source_reference_column": "CTX_RH_ROSTRALANTERIORCINGULATE_SUVR",
+      "labels": [
+        2026
+      ]
+    },
+    {
+      "name": "CTX_RH_ROSTRALMIDDLEFRONTAL",
+      "source_reference_column": "CTX_RH_ROSTRALMIDDLEFRONTAL_SUVR",
+      "labels": [
+        2027
+      ]
+    },
+    {
+      "name": "CTX_RH_SUPERIORFRONTAL",
+      "source_reference_column": "CTX_RH_SUPERIORFRONTAL_SUVR",
+      "labels": [
+        2028
+      ]
+    },
+    {
+      "name": "CTX_RH_SUPERIORPARIETAL",
+      "source_reference_column": "CTX_RH_SUPERIORPARIETAL_SUVR",
+      "labels": [
+        2029
+      ]
+    },
+    {
+      "name": "CTX_RH_SUPERIORTEMPORAL",
+      "source_reference_column": "CTX_RH_SUPERIORTEMPORAL_SUVR",
+      "labels": [
+        2030
+      ]
+    },
+    {
+      "name": "CTX_RH_SUPRAMARGINAL",
+      "source_reference_column": "CTX_RH_SUPRAMARGINAL_SUVR",
+      "labels": [
+        2031
+      ]
+    },
+    {
+      "name": "CTX_RH_TEMPORALPOLE",
+      "source_reference_column": "CTX_RH_TEMPORALPOLE_SUVR",
+      "labels": [
+        2033
+      ]
+    },
+    {
+      "name": "CTX_RH_TRANSVERSETEMPORAL",
+      "source_reference_column": "CTX_RH_TRANSVERSETEMPORAL_SUVR",
+      "labels": [
+        2034
+      ]
+    },
+    {
+      "name": "LEFT_ACCUMBENS_AREA",
+      "source_reference_column": "LEFT_ACCUMBENS_AREA_SUVR",
+      "labels": [
+        26
+      ]
+    },
+    {
+      "name": "LEFT_AMYGDALA",
+      "source_reference_column": "LEFT_AMYGDALA_SUVR",
+      "labels": [
+        18
+      ]
+    },
+    {
+      "name": "LEFT_CAUDATE",
+      "source_reference_column": "LEFT_CAUDATE_SUVR",
+      "labels": [
+        11
+      ]
+    },
+    {
+      "name": "LEFT_CEREBELLUM_CORTEX",
+      "source_reference_column": "LEFT_CEREBELLUM_CORTEX_SUVR",
+      "labels": [
+        8
+      ]
+    },
+    {
+      "name": "LEFT_CEREBELLUM_WHITE_MATTER",
+      "source_reference_column": "LEFT_CEREBELLUM_WHITE_MATTER_SUVR",
+      "labels": [
+        7
+      ]
+    },
+    {
+      "name": "LEFT_CEREBRAL_WHITE_MATTER",
+      "source_reference_column": "LEFT_CEREBRAL_WHITE_MATTER_SUVR",
+      "labels": [
+        2
+      ]
+    },
+    {
+      "name": "LEFT_CHOROID_PLEXUS",
+      "source_reference_column": "LEFT_CHOROID_PLEXUS_SUVR",
+      "labels": [
+        31
+      ]
+    },
+    {
+      "name": "LEFT_HIPPOCAMPUS",
+      "source_reference_column": "LEFT_HIPPOCAMPUS_SUVR",
+      "labels": [
+        17
+      ]
+    },
+    {
+      "name": "LEFT_INF_LAT_VENT",
+      "source_reference_column": "LEFT_INF_LAT_VENT_SUVR",
+      "labels": [
+        5
+      ]
+    },
+    {
+      "name": "LEFT_LATERAL_VENTRICLE",
+      "source_reference_column": "LEFT_LATERAL_VENTRICLE_SUVR",
+      "labels": [
+        4
+      ]
+    },
+    {
+      "name": "LEFT_PALLIDUM",
+      "source_reference_column": "LEFT_PALLIDUM_SUVR",
+      "labels": [
+        13
+      ]
+    },
+    {
+      "name": "LEFT_PUTAMEN",
+      "source_reference_column": "LEFT_PUTAMEN_SUVR",
+      "labels": [
+        12
+      ]
+    },
+    {
+      "name": "LEFT_THALAMUS_PROPER",
+      "source_reference_column": "LEFT_THALAMUS_PROPER_SUVR",
+      "labels": [
+        10
+      ]
+    },
+    {
+      "name": "LEFT_VENTRALDC",
+      "source_reference_column": "LEFT_VENTRALDC_SUVR",
+      "labels": [
+        28
+      ]
+    },
+    {
+      "name": "LEFT_VESSEL",
+      "source_reference_column": "LEFT_VESSEL_SUVR",
+      "labels": [
+        30
+      ]
+    },
+    {
+      "name": "RIGHT_ACCUMBENS_AREA",
+      "source_reference_column": "RIGHT_ACCUMBENS_AREA_SUVR",
+      "labels": [
+        58
+      ]
+    },
+    {
+      "name": "RIGHT_AMYGDALA",
+      "source_reference_column": "RIGHT_AMYGDALA_SUVR",
+      "labels": [
+        54
+      ]
+    },
+    {
+      "name": "RIGHT_CAUDATE",
+      "source_reference_column": "RIGHT_CAUDATE_SUVR",
+      "labels": [
+        50
+      ]
+    },
+    {
+      "name": "RIGHT_CEREBELLUM_CORTEX",
+      "source_reference_column": "RIGHT_CEREBELLUM_CORTEX_SUVR",
+      "labels": [
+        47
+      ]
+    },
+    {
+      "name": "RIGHT_CEREBELLUM_WHITE_MATTER",
+      "source_reference_column": "RIGHT_CEREBELLUM_WHITE_MATTER_SUVR",
+      "labels": [
+        46
+      ]
+    },
+    {
+      "name": "RIGHT_CEREBRAL_WHITE_MATTER",
+      "source_reference_column": "RIGHT_CEREBRAL_WHITE_MATTER_SUVR",
+      "labels": [
+        41
+      ]
+    },
+    {
+      "name": "RIGHT_CHOROID_PLEXUS",
+      "source_reference_column": "RIGHT_CHOROID_PLEXUS_SUVR",
+      "labels": [
+        63
+      ]
+    },
+    {
+      "name": "RIGHT_HIPPOCAMPUS",
+      "source_reference_column": "RIGHT_HIPPOCAMPUS_SUVR",
+      "labels": [
+        53
+      ]
+    },
+    {
+      "name": "RIGHT_INF_LAT_VENT",
+      "source_reference_column": "RIGHT_INF_LAT_VENT_SUVR",
+      "labels": [
+        44
+      ]
+    },
+    {
+      "name": "RIGHT_LATERAL_VENTRICLE",
+      "source_reference_column": "RIGHT_LATERAL_VENTRICLE_SUVR",
+      "labels": [
+        43
+      ]
+    },
+    {
+      "name": "RIGHT_PALLIDUM",
+      "source_reference_column": "RIGHT_PALLIDUM_SUVR",
+      "labels": [
+        52
+      ]
+    },
+    {
+      "name": "RIGHT_PUTAMEN",
+      "source_reference_column": "RIGHT_PUTAMEN_SUVR",
+      "labels": [
+        51
+      ]
+    },
+    {
+      "name": "RIGHT_THALAMUS_PROPER",
+      "source_reference_column": "RIGHT_THALAMUS_PROPER_SUVR",
+      "labels": [
+        49
+      ]
+    },
+    {
+      "name": "RIGHT_VENTRALDC",
+      "source_reference_column": "RIGHT_VENTRALDC_SUVR",
+      "labels": [
+        60
+      ]
+    },
+    {
+      "name": "RIGHT_VESSEL",
+      "source_reference_column": "RIGHT_VESSEL_SUVR",
+      "labels": [
+        62
+      ]
+    }
+  ]
+}

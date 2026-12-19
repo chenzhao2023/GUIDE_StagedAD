@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mrifree-pet"
+version = "0.4.0"
+description = "Experimental MRI-free AV45 PET quantification with Centiloid masks"
+requires-python = ">=3.10,<3.14"
+dependencies = ["numpy>=1.24,<2.4", "scipy>=1.10,<1.16", "nibabel>=5.2,<6", "matplotlib>=3.8,<4", "antspyx==0.6.3", "pydicom>=3,<4"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10", "pydicom>=3,<4"]
+
+[project.scripts]
+mrifree-pet = "mrifree_pet.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mrifree_pet*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["registration: runs actual ANTs registration on a synthetic phantom"]
+

@@ -1,0 +1,61 @@
+{
+  "repository": "https://github.com/Erica-Silvestri/AmyloidPET-Regional-Centiloid-Conversion",
+  "commit": "ce61b512405c9ee70643abcb75a29f0933f41c1a",
+  "license": "CC BY-NC-ND 4.0",
+  "source_files": [
+    {
+      "path": "examples/Voxelwise/InputMaps/NAV/ADavg_NAV_2_MNI.nii.gz",
+      "url": "https://raw.githubusercontent.com/Erica-Silvestri/AmyloidPET-Regional-Centiloid-Conversion/ce61b512405c9ee70643abcb75a29f0933f41c1a/examples/Voxelwise/InputMaps/NAV/ADavg_NAV_2_MNI.nii.gz",
+      "sha256": "c3a5e96fc4845d4fdd88ce3c6c9f1de44aa776ea6d63a0ed51c8f226f4872a6d",
+      "bytes": 3209419,
+      "local_name": "ADavg_NAV_2_MNI.nii.gz"
+    },
+    {
+      "path": "examples/Voxelwise/InputMaps/NAV/YCavg_NAV_2_MNI.nii.gz",
+      "url": "https://raw.githubusercontent.com/Erica-Silvestri/AmyloidPET-Regional-Centiloid-Conversion/ce61b512405c9ee70643abcb75a29f0933f41c1a/examples/Voxelwise/InputMaps/NAV/YCavg_NAV_2_MNI.nii.gz",
+      "sha256": "7feb49538af2a0ce74996b59bf3a58490fb2acaa0a2e4dd92aae4fa3a41b6851",
+      "bytes": 3213486,
+      "local_name": "YCavg_NAV_2_MNI.nii.gz"
+    }
+  ],
+  "intended_use": "Local non-commercial research adaptation; source assets are example group-average maps, not published registration templates",
+  "original_readme": "# AmyloidPET-Regional-Centiloid-Conversion\n\n[![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC_BY--NC--ND_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)\n[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)\n\nA standardized toolset and calibration suite for converting amyloid PET Standardized Uptake Value Ratios (SUVR) to Centiloid (CL) units across regional tabular datasets and voxel-wise 3D/4D NIfTI maps.\n\nSupports 18F-fluorinated tracers (**Florbetaben [FBB]**, **Florbetapir [FBP]**, **Flutemetamol [FMM]**, **NAV4694 [NAV]**) and standard **11C-PiB**.\n\n---\n\n## Directory Structure\n\n```text\nAmyloidPET-Centiloid-Conversion/\n\u251c\u2500\u2500 equations/                                 # Calibration tables and reference assets\n\u2502   \u251c\u2500\u2500 Regional/                              # Regional tabular calibration equations\n\u2502   \u251c\u2500\u2500 Voxelwise/                             # Voxel-wise calibration maps\n\u2502   \u2514\u2500\u2500 Global/                                # Global slope and intercept reference parameters\n\u251c\u2500\u2500 examples/                                  # Example cohorts and validation runs\n\u2502   \u251c\u2500\u2500 Regional/                              # Tabular input and output CSVs\n\u2502   \u2514\u2500\u2500 Voxelwise/                             # 3D/4D NIfTI input and output maps\n\u251c\u2500\u2500 pet_conversion/                            # Core Python package modules\n\u251c\u2500\u2500 scripts/                                   # Batch runners and validation tests\n\u251c\u2500\u2500 .gitignore\n\u251c\u2500\u2500 LICENSE\n\u251c\u2500\u2500 pyproject.toml\n\u251c\u2500\u2500 README.md\n\u2514\u2500\u2500 requirements.txt\n```\n\n---\n\n## Installation\n\nClone the repository and install required dependencies:\n\n```bash\ngit clone https://github.com/Erica-Silvestri/AmyloidPET-Centiloid-Conversion.git\ncd AmyloidPET-Centiloid-Conversion\npip install -r requirements.txt\n```\n\nTo install the package in editable development mode:\n\n```bash\npip install -e .\n```\n\n---\n\n## Conversion Equations\n\n### 1. Regional Conversions (Tabular)\n* **Direct 18F-SUVR to Centiloids:** Applies tracer-specific linear models per region.\n* **18F-SUVR to PiB-equivalent SUVR:** Calibrates fluorinated tracer uptake to PiB SUVR space.\n* **PiB SUVR to Centiloids:** Linear scaling using regional PiB slope and intercept tables.\n\n### 2. Voxel-wise Conversions (NIfTI)\n* **Fluorinated Tracers (`FBB`, `FBP`, `FMM`, `NAV`):**\n\n$$\n\\mathrm{CL} = \\left( \\frac{\\mathrm{gradientPiBGlobal}}{\\mathrm{gradient}_{\\mathrm{tracer}}} \\right) \\times \\mathrm{SUVR} + \\mathrm{interceptCL}_{\\mathrm{local}}\n$$\n\n  * `gradientPiBGlobal` is extracted from `equations/Global/global_equations.csv`.\n  * `gradient_tracer` is loaded from `equations/Voxelwise/gradients.txt`.\n  * `interceptCL_local` is the tracer-specific 3D intercept map (`<TRACER>_regionalInterceptCL_brain.nii.gz`).\n\n* **11C-PiB:**\n\n$$\n\\text{CL} = \\text{gradientPiBGlobal} \\times \\text{SUVR}_{\\text{PiB}} + \\text{interceptCL}_{\\text{PiB}}\n$$\n\n  * `interceptCL_PiB` is `PiB_regionalInterceptCL.nii.gz` located in `equations/Voxelwise/PiB/`.\n\n* All voxel-wise conversions are automatically masked with `equations/Voxelwise/brain_mask.nii.gz`.\n\n---\n\n## Usage Examples\n\n### 1. Regional Tabular Conversion (Python API)\n\n```python\nfrom pet_conversion.regional_fluorinate_to_cl import convert_SUVR_to_CL_withRegionalFormula\nfrom pet_conversion.regional_pib_to_cl import convert_PiBSUVR_to_CL_withRegionalFormula\n\n# Convert Fluorinated table directly to Centiloids\nconvert_SUVR_to_CL_withRegionalFormula(\n    SUVRtab_input=\"examples/Regional/InputTables/FBB-SUVRSFlu-PETREG-standard.csv\",\n    output_fp=\"examples/Regional/OutTables/FBB-CLFlu-PETREG-standard_tool.csv\",\n    drop_unconverted_rois=True\n)\n\n# Convert PiB table to Centiloids\nconvert_PiBSUVR_to_CL_withRegionalFormula(\n    SUVRtab_input=\"examples/Regional/InputTables/FBB-SUVRSPiB-PETREG-standard.csv\",\n    output_fp=\"examples/Regional/OutTables/FBB-CLPiB-PETREG-standard_tool.csv\",\n    drop_unconverted_rois=True\n)\n```\n\n### 2. Voxel-wise NIfTI Conversion (CLI)\n\n#### Fluorinated Tracers:\n```bash\npython -m pet_conversion.voxelwise_suvr_to_cl \\\n    -i /path/to/ADavg_NAV_2_MNI.nii.gz \\\n    -t NAV \\\n    -o /path/to/output/ADavg_NAVcl_2_MNI\n```\n\n#### 11C-PiB:\n```bash\npython -m pet_conversion.voxelwise_pib_to_cl \\\n    -i /path/to/ADavg_PIB_2_MNI.nii.gz \\\n    -o /path/to/output/ADavg_PIBcl_2_MNI\n```\n\n---\n\n## Running Batch Validation\n\nRun the provided validation scripts to test conversions across all example cohorts:\n\n```bash\n# Test all regional tabular conversions\npython scripts/batch_run_regional.py\n\n# Test all voxel-wise conversions\npython scripts/batch_run_voxelwise.py\n```\n\n---\n\n## Citation\n\nIf you use this repository or these calibration equations in your research, please cite:\n\n```bibtex\n@article{CentiloidConversion2026,\n  title   = {Harmonizing amyloid PET tracers at the local level: evaluation of regional Centiloid equations},\n  author  = {Silvestri, E. and Chaggar, P. and Gobbi, S. and Aldea, R. and Klein, G. and Tonietto, M.},\n  journal = {[Journal Name]},\n  year    = {2026},\n  doi     = {[Insert DOI]}\n}\n```\n\n---\n\n## License\n\nThis project and its calibration assets are licensed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)** license.\n\n[![License: CC BY-NC-ND 4.0](https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-nd/4.0/)\n\nSee [LICENSE](LICENSE) for full details.",
+  "tracer": "NAV4694",
+  "construction": "0.5 * MNI AD group-average + 0.5 * MNI YC group-average; equal group weighting, not participant-count weighting",
+  "normalization": "No additional intensity normalization or smoothing",
+  "output_sha256": "7db3bc61af28efc3b4e8c5fb0afdd500d647087439e91c2f896d6333fa4bf2f3",
+  "shape": [
+    91,
+    109,
+    91
+  ],
+  "affine": [
+    [
+      -2.0,
+      0.0,
+      0.0,
+      90.0
+    ],
+    [
+      0.0,
+      2.0,
+      0.0,
+      -126.0
+    ],
+    [
+      0.0,
+      0.0,
+      2.0,
+      -72.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "registration_validation": "NOT VALIDATED; input group-average maps were supplied as conversion examples, not validated registration templates",
+  "cohort_provenance": "AD/YC group identities are based on upstream filenames; sample sizes, processing history and participant composition not independently verified",
+  "redistribution": "Local non-commercial research adaptation. Source license is CC BY-NC-ND 4.0; do not redistribute derived assets as licensed official templates."
+}

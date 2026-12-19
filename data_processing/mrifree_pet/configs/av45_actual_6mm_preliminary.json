@@ -1,0 +1,22 @@
+{
+  "method_id": "av45_actual_6mm_cl_antspy_rpop_preliminary_v0.2",
+  "template": "../assets/rpop/Template_FBP_all.nii",
+  "template_source": "rPOP FBP average template, pinned original source in assets/rpop/source.json; not Landau 2023 original template",
+  "target_mask": "../assets/gaain/voi_ctx_2mm.nii",
+  "reference_mask": "../assets/gaain/voi_WhlCbl_2mm.nii",
+  "mask_affine_policy": "sform",
+  "mask_source": "GAAIN standard 2 mm Centiloid CTX and whole cerebellum",
+  "tracer": "FBP",
+  "registration": {
+    "backend": "antspy",
+    "transform": "SyN",
+    "seed": 2026,
+    "aff_iterations": [1000, 500, 250, 100],
+    "reg_iterations": [60, 40, 20]
+  },
+  "min_coverage": 0.995,
+  "max_mask_volume_change": 0.01,
+  "allow_unverified_timing": true,
+  "calibration": null,
+  "interpretation": "Actual ADNI PET preliminary prototype, not original Landau reproduction. Series labels specify 6 mm; actual post-injection timing unavailable and explicitly unverified. No additional smoothing or Centiloid conversion."
+}

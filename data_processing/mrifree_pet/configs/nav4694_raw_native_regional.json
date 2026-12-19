@@ -1,0 +1,44 @@
+{
+  "method_id": "nav4694_experimental_ad_yc_template_antspy_research_v0.5",
+  "template": "../assets/experimental_amyloid/Template_NAV4694_AD_YC_balanced_research.nii.gz",
+  "template_source": "Derived balanced mean of public MNI AD/YC conversion-example group averages; NOT a published registration template; see candidate provenance",
+  "target_mask": "../assets/gaain/voi_ctx_2mm.nii",
+  "reference_mask": "../assets/gaain/voi_WhlCbl_2mm.nii",
+  "mask_affine_policy": "sform",
+  "mask_source": "GAAIN standard 2 mm Centiloid CTX and whole cerebellum",
+  "tracer": "NAV4694",
+  "registration": {
+    "backend": "antspy",
+    "transform": "SyN",
+    "seed": 2026,
+    "aff_iterations": [
+      1000,
+      500,
+      250,
+      100
+    ],
+    "reg_iterations": [
+      60,
+      40,
+      20
+    ]
+  },
+  "min_coverage": 0.995,
+  "max_mask_volume_change": 0.01,
+  "allow_unverified_timing": true,
+  "calibration": null,
+  "interpretation": "NAV4694 research SUVR; nominal 50-70 minute window; native resolution unknown; no calibrated Centiloid or amyloid status",
+  "regional": {
+    "atlas_id": "cvs35_DK_MNI152_research",
+    "atlas": "../assets/cvs35_dk/atlas_cvs35_dk_mni_mm.nii.gz",
+    "definitions": "../assets/cvs35_dk/regions.json",
+    "source_record": "../assets/cvs35_dk/source.json",
+    "space_compatibility": "CVS35 MNI atlas resampled to supplied NAV4694 template; experimental; visual QC required",
+    "min_coverage": 0.995,
+    "small_roi_voxels": 20,
+    "max_total_atlas_volume_change": 0.05
+  },
+  "allow_native_resolution": true,
+  "experimental_template": true,
+  "template_candidate_provenance": "../assets/experimental_amyloid/NAV4694_source.json"
+}

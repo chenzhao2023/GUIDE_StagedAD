@@ -1,0 +1,28 @@
+{
+  "repository": "https://github.com/miykael/atlasreader",
+  "commit": "093fe0f360941a89bcc3e019ffbe54c57fc083e5",
+  "atlas_origin": "FreeSurfer 6 cvs_avg35_inMNI152/mri/aparc+aseg.mgz converted by atlasreader",
+  "space": "MNI152 (CVS35); experimental pairing with rPOP FBP template",
+  "not_NPDKA": true,
+  "license": "FreeSurfer software license; see UPSTREAM_README.md and https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense",
+  "files": {
+    "atlas_desikan_killiany.nii.gz": {
+      "url": "https://raw.githubusercontent.com/miykael/atlasreader/093fe0f360941a89bcc3e019ffbe54c57fc083e5/atlasreader/data/atlases/atlas_desikan_killiany.nii.gz",
+      "sha256": "2c81c6e2cd54581691430308b0989f2779616f6a9e4ad514296ea55bed078492"
+    },
+    "labels_desikan_killiany.csv": {
+      "url": "https://raw.githubusercontent.com/miykael/atlasreader/093fe0f360941a89bcc3e019ffbe54c57fc083e5/atlasreader/data/atlases/labels_desikan_killiany.csv",
+      "sha256": "6ca4a4943a364fa99d63c55d3809ff000f545cf1a91b9455ec64488791c2b2d6"
+    },
+    "UPSTREAM_README.md": {
+      "url": "https://raw.githubusercontent.com/miykael/atlasreader/093fe0f360941a89bcc3e019ffbe54c57fc083e5/atlasreader/data/README.md",
+      "sha256": "eb1cac689b9faeeb574e9834327f7881159479c4da2a36aeb707421835090ad9"
+    }
+  },
+  "derived_image": {
+    "path": "atlas_cvs35_dk_mni_mm.nii.gz",
+    "change": "Set documented millimetre units in NIfTI header; voxel labels and affine unchanged",
+    "sha256": "549ec272668e80b06a8049268504a2c447c0e24bf4443f73a644788398d6cdf1"
+  },
+  "git_tree": "b857afcceda8143494c18a303c80421b21377ede"
+}

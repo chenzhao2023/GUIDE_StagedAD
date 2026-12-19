@@ -1,0 +1,44 @@
+{
+  "method_id": "pib_raw_native_antspy_magia_template_cvs35_research_v0.6",
+  "template": "../assets/rpop/Template_PIB_all.nii",
+  "template_source": "Original Turku AIVO / MAGIA PIB template, paper DOI 10.3389/fninf.2020.00003; not an rPOP PIB asset",
+  "target_mask": "../assets/gaain/voi_ctx_2mm.nii",
+  "reference_mask": "../assets/gaain/voi_WhlCbl_2mm.nii",
+  "mask_affine_policy": "sform",
+  "mask_source": "GAAIN standard 2 mm Centiloid CTX and whole cerebellum",
+  "tracer": "PIB",
+  "registration": {
+    "backend": "antspy",
+    "transform": "SyN",
+    "seed": 2026,
+    "aff_iterations": [
+      1000,
+      500,
+      250,
+      100
+    ],
+    "reg_iterations": [
+      60,
+      40,
+      20
+    ]
+  },
+  "min_coverage": 0.995,
+  "max_mask_volume_change": 0.01,
+  "allow_unverified_timing": true,
+  "calibration": null,
+  "interpretation": "Raw PIB research SUVR; unknown native resolution; unvalidated timing; no calibrated CL or amyloid classification.",
+  "regional": {
+    "atlas_id": "cvs35_DK_MNI152_research",
+    "atlas": "../assets/cvs35_dk/atlas_cvs35_dk_mni_mm.nii.gz",
+    "definitions": "../assets/cvs35_dk/regions.json",
+    "source_record": "../assets/cvs35_dk/source.json",
+    "space_compatibility": "CVS35 MNI atlas sampled on original 1 mm Turku/MAGIA PIB template; geometric compatibility checked; visual QC and method validation still required",
+    "min_coverage": 0.995,
+    "small_roi_voxels": 20,
+    "max_total_atlas_volume_change": 0.05
+  },
+  "allow_native_resolution": true,
+  "template_source_record": "../assets/rpop/PIB_source.json",
+  "template_sha256": "98ea3f9420a97327988602fb4e3a20b6365da6ca4f392d565157734ca523890e"
+}

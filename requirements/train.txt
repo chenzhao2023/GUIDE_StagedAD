@@ -1,0 +1,18 @@
+# Training / evaluation environment (GUIDE, gates, baselines, analysis, paper figures).
+# Versions are those of the environment the paper's results were produced with (Python 3.11).
+# torch is installed separately: pip install torch==1.13.1+cu117 --extra-index-url https://download.pytorch.org/whl/cu117
+numpy==1.26.4
+pandas==2.0.3
+scipy==1.10.1
+scikit-learn==1.4.0
+einops==0.8.2
+joblib==1.4.2
+matplotlib==3.7.5
+xgboost==3.2.0
+nibabel==5.3.3
+pydicom==3.0.2
+tqdm==4.66.5
+
+# for the analysis notebooks
+jupyterlab  # optional, any recent version
+ipykernel==7.2.0

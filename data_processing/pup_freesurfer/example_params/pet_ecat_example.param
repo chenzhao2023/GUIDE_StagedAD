@@ -1,0 +1,137 @@
+################################################################################
+# PET source data params                                                      #
+################################################################################
+
+# petdir description
+petdir="/app/data/PET_Data/I25918_pet"
+
+# petfn description
+petfn="*.v"
+
+# petid description
+petid="I<image_id>"
+
+# half_life description
+half_life=1223
+
+# format description
+format=1
+
+# filterxy description
+filterxy=5.0
+
+# filterz description
+filterz=5.0
+
+# delay description
+delay=0
+
+################################################################################
+# PET motion correction params                                                #
+################################################################################
+
+# tbl description
+tbl=300
+
+# tolmoco description
+tolmoco=200
+
+################################################################################
+# FREESURFER parameters                                                       #
+################################################################################
+
+# FS description
+FS=1
+
+# fsdir description
+fsdir="/app/data/PET_Data/I25942_mri/I<image_id>/mri"
+
+# t1 description
+t1="T1.mgz"
+
+# wmparc description
+wmparc="wmparc.mgz"
+
+# fslut description
+fslut="/app/FreeSurferColorLUT.txt"
+
+################################################################################
+# PET to target registration parameters                                       #
+################################################################################
+
+# refimg description
+refimg="T1001"
+
+# tolreg description
+tolreg=200
+
+# rmf description
+rmf="-rm"
+
+# mmf description
+mmf="-mm"
+
+# rbf description
+rbf="-rb 8"
+
+# mbf description
+mbf="-mb 6"
+
+# modf description
+modf=""
+
+################################################################################
+# ROI parameters                                                              #
+################################################################################
+
+# roiimg description
+roiimg="/app/data/PET_Data/I25942_mri/I<image_id>/mri/brainmask.mgz"
+
+# rsflist description
+rsflist="/app/ROIs"
+
+# roilist description
+roilist="/app/ROIs"
+
+################################################################################
+# PVC flags                                                                   #
+################################################################################
+
+# pvc2cflag description
+pvc2cflag=1
+
+# rsfflag description
+rsfflag=1
+
+# fwhm description
+fwhm=6.0
+
+################################################################################
+# Modeling parameters                                                         #
+################################################################################
+
+# mst description
+mst=0
+
+# mdt description
+mdt=30
+
+# model description
+model="logan"
+
+# suvr description
+suvr=1
+
+# k2 description
+k2=0.16
+
+# refroistr description
+refroistr="Left-Cerebellum-Cortex"
+
+################################################################################
+# Reporting parameters                                                        #
+################################################################################
+
+# roisfn description
+roisfn="/app/ROIs"
+

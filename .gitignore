@@ -1,0 +1,13 @@
+# cohort-derived data: restricted by the ADNI, AIBL, NACC and OASIS data use agreements, never publish
+data/mrifree_pet_packages/
+data/processed_data/
+data/thesis/
+# outputs
+runs/
+# environments and caches
+venv-*/
+.venv*/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/

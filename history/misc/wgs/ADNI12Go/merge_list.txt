@@ -1,0 +1,2 @@
+wgs\ADNI12Go\ADNI_GO2_GWAS_2nd_orig_BIN
+wgs\ADNI12Go\ADNI_GO_2_Forward_Bin

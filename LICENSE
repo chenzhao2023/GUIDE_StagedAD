@@ -1,0 +1,38 @@
+GUIDE Research-Only License
+
+Copyright (c) 2026 Yehong Huang, Huan Huang, Selena He, Chen Zhao. All rights reserved.
+
+1. Permission. Subject to the conditions below, any individual is granted a free, non-exclusive,
+   non-transferable license to download, use and modify this software (the source code, documentation and
+   accompanying files, the "Software") solely for their own non-commercial research, including academic
+   research and teaching.
+
+2. Restrictions. Without prior written permission from the copyright holders, you may not:
+   a. use the Software, or any modified version or part of it, for any commercial purpose, including in a
+      commercial product or service, for consulting, or for research carried out for or on behalf of a
+      commercial entity;
+   b. redistribute, publish, sublicense, sell, rent or otherwise make available the Software, a modified
+      version or any part of it to any third party; this includes uploading it to public or shared
+      repositories other than the copyright holders' own.
+
+3. Attribution. Publications and other works that use the Software or results obtained with it must cite
+   the associated paper: "GUIDE: Uncertainty-gated Evidential Learning for Cost-aware Multimodal
+   Alzheimer's Disease Diagnosis" (citation details in README.md once published).
+
+4. Third-party components. Files supplied by third parties keep their own licenses and are not covered by
+   this license: PUP and the 4dfp tools (third_party/pup/LICENSE), the dcm2niix binary
+   (data_processing/mrifree_pet/tools/dcm2niix/license.txt), and the templates and masks in
+   data_processing/mrifree_pet/assets/ (see its README.md). Data from ADNI, AIBL, NACC and OASIS-3 are not
+   part of the Software and are governed by those cohorts' data use agreements.
+
+5. Requests. Permission for uses not covered by Section 1 (for example commercial use or redistribution)
+   may be requested from the copyright holders.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+   CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. The Software is a research
+   tool and must not be used for clinical diagnosis or patient care.
+
+7. Termination. This license ends automatically if any of its conditions is breached.

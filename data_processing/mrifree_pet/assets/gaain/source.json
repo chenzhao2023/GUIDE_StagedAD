@@ -1,0 +1,8 @@
+{
+  "url": "https://www.gaaindata.org/data/centiloid/Centiloid_Std_VOI.zip",
+  "archive_sha256": "ee1bee41b68c1f25a253268dc712cb7b367db3c112cf8f60a53e414b20e59ad2",
+  "members": [
+    "Centiloid_Std_VOI/nifti/2mm/voi_ctx_2mm.nii",
+    "Centiloid_Std_VOI/nifti/2mm/voi_WhlCbl_2mm.nii"
+  ]
+}

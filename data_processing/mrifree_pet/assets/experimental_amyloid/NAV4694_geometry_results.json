@@ -1,0 +1,228 @@
+{
+  "method_id": "nav4694_raw_native_rigid_average_antspy_research_v0.5",
+  "assets": {
+    "template": {
+      "path": "/tmp/pet_template_candidates/derived/Template_NAV4694_AD_YC_balanced_research.nii.gz",
+      "sha256": "7db3bc61af28efc3b4e8c5fb0afdd500d647087439e91c2f896d6333fa4bf2f3",
+      "shape": [
+        91,
+        109,
+        91
+      ],
+      "affine": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          0.0,
+          2.0,
+          0.0,
+          -126.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0,
+          -72.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_policy": "strict",
+      "qform_sform_conflict": false,
+      "spatial_units_in_file": "mm"
+    },
+    "target": {
+      "path": "/media/aiyubali/26509040-2e72-4c61-b8a6-aae84980c600/MRI-Free_PET/assets/gaain/voi_ctx_2mm.nii",
+      "sha256": "424d8611edb1f68deb4e08436af224a7e558f2dff2294d944015a44dde1341a5",
+      "shape": [
+        91,
+        109,
+        91
+      ],
+      "affine": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          0.0,
+          2.0,
+          0.0,
+          -126.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0,
+          -72.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_policy": "sform",
+      "qform_sform_conflict": true,
+      "spatial_units_in_file": "mm",
+      "source_volume_mm3": 234623.99999999994,
+      "used_volume_mm3": 234623.99999999994,
+      "voxel_count": 29328
+    },
+    "reference": {
+      "path": "/media/aiyubali/26509040-2e72-4c61-b8a6-aae84980c600/MRI-Free_PET/assets/gaain/voi_WhlCbl_2mm.nii",
+      "sha256": "8bbf0aa0ee6f3f2d34e273689493b4d05ec8a2a5fbb39840d9694942b1c09c22",
+      "shape": [
+        91,
+        109,
+        91
+      ],
+      "affine": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          0.0,
+          2.0,
+          0.0,
+          -126.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0,
+          -72.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_policy": "sform",
+      "qform_sform_conflict": true,
+      "spatial_units_in_file": "mm",
+      "source_volume_mm3": 119519.99999999997,
+      "used_volume_mm3": 119519.99999999997,
+      "voxel_count": 14940
+    }
+  },
+  "scans_checked": 0,
+  "software": {
+    "antspyx": "0.6.3",
+    "numpy": "2.3.5",
+    "scipy": "1.15.3",
+    "nibabel": "5.4.2",
+    "matplotlib": "3.11.0"
+  },
+  "unverified_timing_scans": 0,
+  "centiloid_status": "not_calibrated",
+  "validation_status": "research_prototype",
+  "regional": {
+    "atlas_id": "cvs35_DK_MNI152_research",
+    "atlas": {
+      "path": "/media/aiyubali/26509040-2e72-4c61-b8a6-aae84980c600/MRI-Free_PET/assets/cvs35_dk/atlas_cvs35_dk_mni_mm.nii.gz",
+      "sha256": "549ec272668e80b06a8049268504a2c447c0e24bf4443f73a644788398d6cdf1",
+      "shape": [
+        143,
+        155,
+        181
+      ],
+      "affine": [
+        [
+          -1.0,
+          0.0,
+          0.0,
+          72.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -107.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          82.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "affine_policy": "strict",
+      "qform_sform_conflict": false,
+      "spatial_units_in_file": "mm"
+    },
+    "definitions": {
+      "path": "/media/aiyubali/26509040-2e72-4c61-b8a6-aae84980c600/MRI-Free_PET/assets/cvs35_dk/regions.json",
+      "sha256": "363865679b3487c6a992cd75072fa5fe669009b2d0abfb5e224091c3164a149b"
+    },
+    "space_compatibility": "CVS35 MNI atlas resampled to supplied NAV4694 template; experimental; visual QC required",
+    "source_atlas_volume_mm3": 1423745.0,
+    "template_atlas_volume_mm3": 1423447.9999999998,
+    "volume_semantics": "fixed template ROI support, NOT participant anatomical/MRI volume",
+    "reference": "same whole-cerebellum reference used by the global run",
+    "min_coverage": 0.995,
+    "small_roi_voxels": 20,
+    "additional_mask_assets": {},
+    "requested_regions": 164,
+    "available_regions": 161,
+    "unavailable_regions": {
+      "COMPOSITE_REF": "validated_reference_mask_required",
+      "ERODED_SUBCORTICALWM": "validated_reference_mask_required",
+      "VENTRICLE_5TH": "label_absent_from_cvs35_atlas"
+    },
+    "source_record": {
+      "path": "/media/aiyubali/26509040-2e72-4c61-b8a6-aae84980c600/MRI-Free_PET/assets/cvs35_dk/source.json",
+      "sha256": "25bc3bec7f421570e099406997d41c1dad36be60d5ed53db9dbd5262a46f4bc0",
+      "content": {
+        "repository": "https://github.com/miykael/atlasreader",
+        "commit": "093fe0f360941a89bcc3e019ffbe54c57fc083e5",
+        "atlas_origin": "FreeSurfer 6 cvs_avg35_inMNI152/mri/aparc+aseg.mgz converted by atlasreader",
+        "space": "MNI152 (CVS35); experimental pairing with rPOP FBP template",
+        "not_NPDKA": true,
+        "license": "FreeSurfer software license; see UPSTREAM_README.md and https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense",
+        "files": {
+          "atlas_desikan_killiany.nii.gz": {
+            "url": "https://raw.githubusercontent.com/miykael/atlasreader/093fe0f360941a89bcc3e019ffbe54c57fc083e5/atlasreader/data/atlases/atlas_desikan_killiany.nii.gz",
+            "sha256": "2c81c6e2cd54581691430308b0989f2779616f6a9e4ad514296ea55bed078492"
+          },
+          "labels_desikan_killiany.csv": {
+            "url": "https://raw.githubusercontent.com/miykael/atlasreader/093fe0f360941a89bcc3e019ffbe54c57fc083e5/atlasreader/data/atlases/labels_desikan_killiany.csv",
+            "sha256": "6ca4a4943a364fa99d63c55d3809ff000f545cf1a91b9455ec64488791c2b2d6"
+          },
+          "UPSTREAM_README.md": {
+            "url": "https://raw.githubusercontent.com/miykael/atlasreader/093fe0f360941a89bcc3e019ffbe54c57fc083e5/atlasreader/data/README.md",
+            "sha256": "eb1cac689b9faeeb574e9834327f7881159479c4da2a36aeb707421835090ad9"
+          }
+        },
+        "derived_image": {
+          "path": "atlas_cvs35_dk_mni_mm.nii.gz",
+          "change": "Set documented millimetre units in NIfTI header; voxel labels and affine unchanged",
+          "sha256": "549ec272668e80b06a8049268504a2c447c0e24bf4443f73a644788398d6cdf1"
+        },
+        "git_tree": "b857afcceda8143494c18a303c80421b21377ede"
+      }
+    }
+  }
+}

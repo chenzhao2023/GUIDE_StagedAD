@@ -1,0 +1,38 @@
+{
+  "tracer": "PIB",
+  "installed_filename": "Template_PIB_all.nii",
+  "original_filename": "[11c]pib.nii",
+  "provider": "Turku PET Centre / University of Turku, AIVO and MAGIA",
+  "repository": "https://github.com/tkkarjal/magia",
+  "commit": "8e94d0cd6b272f027deb57bd21c01d76a50eaf83",
+  "url": "https://raw.githubusercontent.com/tkkarjal/magia/8e94d0cd6b272f027deb57bd21c01d76a50eaf83/templates/%5B11c%5Dpib.nii",
+  "official_template_page": "https://aivo.utu.fi/templates/",
+  "official_archive_url": "https://aivo.utu.fi/wp-content/uploads/2018/05/11cpib.nii_.zip",
+  "official_archive_sha256": "9888abae8103df44c70df44908bd8b081cd2fc4dd6dfe95e6dd7c3850e781fe5",
+  "sha256": "98ea3f9420a97327988602fb4e3a20b6365da6ca4f392d565157734ca523890e",
+  "official_archive_and_repository_binary_identical": true,
+  "repository_license": "MIT; copyright (c) 2018 tkkarjal",
+  "paper": {
+    "title": "Magia: Robust Automated Image Processing and Kinetic Modeling Toolbox for PET Neuroinformatics",
+    "year": 2020,
+    "doi": "10.3389/fninf.2020.00003",
+    "url": "https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2020.00003/full"
+  },
+  "preparation": "Original downloaded NIfTI bytes preserved; local filename only changed; no averaging, smoothing, normalization or resampling",
+  "shape": [
+    157,
+    189,
+    156
+  ],
+  "voxel_sizes_mm": [
+    1,
+    1,
+    1
+  ],
+  "space": "MNI, as documented by AIVO",
+  "effective_resolution": "Unsmoothed according to AIVO; 1 mm voxel spacing is not effective PET FWHM",
+  "construction_reported_by_provider": "Sum individual frames, spatially normalize to MNI, average across subjects, mirror-average",
+  "source_not_rpop": true,
+  "storage_note": "Stored in assets/rpop at user request; this is a MAGIA/Turku asset, not an rPOP template",
+  "validation_limit": "Published author-provided normalization template. MAGIA paper notes most testing was MRI-based; this ANTs/CVS35/GAAIN combination remains an independently unvalidated research implementation. No Centiloid calibration is implied."
+}
